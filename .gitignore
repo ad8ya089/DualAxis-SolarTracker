@@ -1,0 +1,44 @@
+# MATLAB / Simulink
+*.asv
+*.m~
+*.slxc
+*.autosave
+slprj/
+*_project/
+*.prj
+*.mlappinstall
+*.mlx.bak
+
+# Simulink cache & codegen
+*.slx.r*
+*.mex*
+codegen/
+cache/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# Editors / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary / extraction artifacts
+_extract_*.txt
+_section_*.txt
+*_clean.txt
+*.tmp
+
+# Python (if used for docs tooling)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Large local dumps
+*.log
